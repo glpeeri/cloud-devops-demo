@@ -20,5 +20,5 @@ export default {
         const sonuc = kontrol(sicaklik);
         console.log("Sicaklik:", sicaklik, "Sonuc:", sonuc);
         return new Response("Sonuc: " + sonuc);
-}
+    }
 };
